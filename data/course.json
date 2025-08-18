@@ -1,0 +1,27 @@
+{
+  "term": "Spring",
+  "year": "2025",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [],
+  "legacy_uid": "",
+  "instructors": {
+    "content": [],
+    "website": "how-to-iron-clothes"
+  },
+  "course_image": {
+    "content": "",
+    "website": "how-to-iron-clothes"
+  },
+  "course_title": "Ironing clothes",
+  "hide_download": false,
+  "mit_learn_topics": [],
+  "course_description": "Learn to iron your pants",
+  "department_numbers": [],
+  "extra_course_numbers": "",
+  "primary_course_number": "IRON100",
+  "learning_resource_types": [],
+  "site_uid": "604e5c6e-e5cf-47fa-acfa-fbaec7536648",
+  "site_short_id": "how-to-iron"
+}
