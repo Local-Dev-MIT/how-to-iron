@@ -1,0 +1,5 @@
+leftnav:
+- identifier: d5797446-f41e-40fa-b32d-9ea9b4a8c43b
+  name: First Page
+  pageRef: /pages/p1
+  weight: 10
