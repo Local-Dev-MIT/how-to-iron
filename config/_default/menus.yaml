@@ -1,5 +1,5 @@
 leftnav:
 - identifier: d5797446-f41e-40fa-b32d-9ea9b4a8c43b
-  name: First Page
-  pageRef: /pages/p1
+  name: p1 is amazing
+  pageRef: /pages/p1-is-amazing
   weight: 10
