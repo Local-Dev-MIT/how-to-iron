@@ -11,7 +11,7 @@ image_metadata:
   caption: ''
   credit: ''
   image-alt: ''
-language: ''
+language: vi
 learning_resource_types: []
 level: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
