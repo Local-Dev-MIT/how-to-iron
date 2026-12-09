@@ -2,7 +2,7 @@
 content_type: resource
 description: ''
 draft: false
-file: /ol-ocw-studio-app-local/courses/how-to-iron/pr3397-int-h1.pdf
+file: /ol-ocw-studio-app-local/courses/iron100-ironing-clothes-spring-2025/pr3397-int-h1.pdf
 file_type: application/pdf
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 resourcetype: Document
